@@ -1,0 +1,15 @@
+
+:root{--bg:#0b0c10;--panel:#111218;--text:#e8e8ea;--muted:#a9abb3;--accent:#8ab4f8;}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:900px;margin:0 auto;padding:48px 24px}
+.header{display:flex;gap:24px;align-items:flex-start;margin-bottom:24px}
+.headline{font-weight:700;margin:.25rem 0}.tagline{color:var(--muted);margin:.25rem 0 1rem}
+.links{color:var(--muted)}
+h1{font-size:2.2rem;margin:0 0 .2rem}h2{font-size:1.3rem;margin:28px 0 10px}
+ul{margin:.5rem 0 0 1.25rem}
+.pill-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.pill-list li{background:#171924;border:1px solid #202331;border-radius:999px;padding:8px 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid #202331;border-radius:14px;padding:16px}
+footer{margin-top:36px;color:var(--muted)}
